@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://haloverainsurance.com/sitemap.xml
